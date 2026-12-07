@@ -49,6 +49,6 @@
     "image": "https://raw.githubusercontent.com/richards-ensono/pi-openspec-status/main/assets/overlay.png"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^8.0.0"
   }
 }
