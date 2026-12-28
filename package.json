@@ -39,7 +39,7 @@
     "@earendil-works/pi-tui": "^1.1.0",
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "^26.1.1",
-    "fast-check": "^4.9.0",
+    "fast-check": "^5.0.1",
     "typescript": "^7.0.2"
   },
   "pi": {
@@ -49,6 +49,6 @@
     "image": "https://raw.githubusercontent.com/richards-ensono/pi-openspec-status/main/assets/overlay.png"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^8.0.0"
   }
 }
